@@ -1,0 +1,6 @@
+{
+  "name": "TKA Matematika SMK",
+  "description": "Aplikasi pembelajaran interaktif dan persiapan Tes Kemampuan Akademik (TKA) Matematika Kelas X, XI, dan XII SMK lengkap dengan bank soal, HOTS, simulasi CBT tryout, rumus cepat, analisis diagnostik, dan AI Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
